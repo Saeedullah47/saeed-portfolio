@@ -1,0 +1,278 @@
+/* ==========================================
+   NAVBAR RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .nav-links{
+
+        position:fixed;
+
+        top:80px;
+
+        right:-100%;
+
+        width:280px;
+
+        height:calc(100vh - 80px);
+
+        background:#111827;
+
+        flex-direction:column;
+
+        justify-content:flex-start;
+
+        align-items:center;
+
+        padding-top:40px;
+
+        transition:.4s;
+
+    }
+
+    .nav-links.active{
+
+        right:0;
+
+    }
+
+    #menuBtn{
+
+        display:block;
+
+    }
+
+}
+/* ==========================================
+   HERO RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .hero-container{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .hero-description{
+
+        margin:auto auto 35px;
+
+    }
+
+    .hero-buttons{
+
+        justify-content:center;
+
+    }
+
+    .hero-social{
+
+        justify-content:center;
+
+    }
+
+    .image-box{
+
+        width:300px;
+
+        height:300px;
+
+        margin-top:50px;
+
+    }
+
+    .hero h1{
+
+        font-size:48px;
+
+    }
+
+    .hero h2{
+
+        font-size:26px;
+
+    }
+
+}
+/* ==========================================
+   ABOUT RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .about-wrapper{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .about-details{
+
+        grid-template-columns:1fr;
+
+    }
+
+    .stats-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+
+
+@media (max-width:600px){
+
+    .stats-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================================
+   SKILLS RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .skills-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================================
+   CERTIFICATIONS RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .certification-grid{
+
+        grid-template-columns:repeat(2,1fr);
+
+    }
+
+}
+
+@media (max-width:600px){
+
+    .certification-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================================
+   TIMELINE RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .timeline::before{
+
+        left:28px;
+
+    }
+
+    .timeline-item{
+
+        width:100%;
+
+        left:0;
+
+        padding-left:80px;
+
+        padding-right:20px;
+
+    }
+
+    .timeline-icon{
+
+        left:0;
+
+        right:auto;
+
+    }
+
+    .timeline-item:nth-child(odd) .timeline-icon,
+
+    .timeline-item:nth-child(even) .timeline-icon{
+
+        left:0;
+
+    }
+
+}
+/* ==========================================
+   PROJECTS RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .projects-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================================
+   RESUME RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .resume-content{
+
+        flex-direction:column;
+
+        text-align:center;
+
+    }
+
+}
+/* ==========================================
+   CONTACT RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .contact-wrapper{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
+/* ==========================================
+   FOOTER RESPONSIVE
+========================================== */
+
+@media (max-width:992px){
+
+    .footer-grid{
+
+        grid-template-columns:1fr;
+
+        text-align:center;
+
+    }
+
+    .social-icons{
+
+        justify-content:center;
+
+    }
+
+}
