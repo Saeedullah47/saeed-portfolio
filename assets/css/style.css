@@ -1504,3 +1504,51 @@ section{
     border-bottom:none;
 
 }
+/* ==========================================
+   ENTERPRISE TECHNOLOGIES
+========================================== */
+
+.technologies{
+
+    padding:100px 0;
+
+}
+
+.technology-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.technology-card{
+
+    padding:35px 20px;
+    text-align:center;
+    transition:all .35s ease;
+
+}
+
+.technology-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.technology-card i{
+
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+
+}
+
+.technology-card h3{
+
+    color:var(--white);
+    font-size:18px;
+
+}
