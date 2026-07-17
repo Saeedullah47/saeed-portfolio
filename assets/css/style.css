@@ -1396,3 +1396,62 @@ section{
     font-weight:600;
 
 }
+/* ==========================================
+   HIGHLIGHTS
+========================================== */
+
+.highlights{
+
+    padding:80px 0;
+
+}
+
+.highlights-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:25px;
+
+}
+
+.highlight-card{
+
+    text-align:center;
+
+    padding:35px 25px;
+
+    transition:var(--transition);
+
+}
+
+.highlight-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.highlight-card i{
+
+    font-size:42px;
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.highlight-card h3{
+
+    color:var(--white);
+
+    margin-bottom:12px;
+
+}
+
+.highlight-card p{
+
+    line-height:1.8;
+
+}
