@@ -1552,3 +1552,69 @@ section{
     font-size:18px;
 
 }
+/* ==========================================
+   CERTIFICATIONS
+========================================== */
+
+.certifications{
+
+    padding:100px 0;
+
+}
+
+.certification-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+.certification-card{
+
+    padding:30px;
+    text-align:center;
+    transition:.35s;
+
+}
+
+.certification-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.certification-card img{
+
+    width:80px;
+    height:80px;
+    object-fit:contain;
+    margin-bottom:20px;
+
+}
+
+.certification-card h3{
+
+    color:var(--white);
+    margin-bottom:10px;
+
+}
+
+.certification-card p{
+
+    margin-bottom:20px;
+
+}
+
+.certificate-status{
+
+    display:inline-block;
+    margin-bottom:20px;
+    padding:8px 16px;
+    border-radius:30px;
+    background:#22c55e;
+    color:#fff;
+    font-size:13px;
+    font-weight:600;
+
+}
