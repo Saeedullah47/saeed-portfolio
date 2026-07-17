@@ -1670,3 +1670,152 @@ section{
     line-height:1.8;
 
 }
+/* ==========================================
+   ENTERPRISE LAB ARCHITECTURE
+========================================== */
+
+.lab-architecture{
+
+    padding:100px 0;
+
+}
+
+.architecture-grid{
+
+    display:grid;
+    grid-template-columns:repeat(3,1fr);
+    gap:30px;
+
+}
+
+.architecture-card{
+
+    padding:35px;
+    text-align:center;
+    transition:.35s;
+
+}
+
+.architecture-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.architecture-card i{
+
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+
+}
+
+.architecture-card h3{
+
+    color:var(--white);
+    margin-bottom:15px;
+
+}
+
+.architecture-card p{
+
+    line-height:1.8;
+
+}
+/* ==========================================
+   ACHIEVEMENTS
+========================================== */
+
+.achievements{
+
+    padding:100px 0;
+
+}
+
+.achievement-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:30px;
+
+}
+
+.achievement-card{
+
+    text-align:center;
+    padding:35px;
+    transition:.35s;
+
+}
+
+.achievement-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.achievement-card i{
+
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+
+}
+
+.achievement-card h3{
+
+    color:var(--white);
+    margin-bottom:15px;
+
+}
+
+.achievement-card p{
+
+    line-height:1.8;
+
+}
+/* ==========================================
+   TECH STACK
+========================================== */
+
+.tech-stack{
+
+    padding:100px 0;
+
+}
+
+.stack-grid{
+
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:25px;
+
+}
+
+.stack-card{
+
+    text-align:center;
+    padding:35px;
+    transition:.35s;
+
+}
+
+.stack-card:hover{
+
+    transform:translateY(-10px);
+
+}
+
+.stack-card i{
+
+    font-size:55px;
+    color:var(--primary);
+    margin-bottom:20px;
+
+}
+
+.stack-card h3{
+
+    color:var(--white);
+
+}
