@@ -299,3 +299,12 @@
     }
 
 }
+@media (max-width:992px){
+
+    .skills-category-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}

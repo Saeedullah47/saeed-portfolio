@@ -1455,3 +1455,52 @@ section{
     line-height:1.8;
 
 }
+.technical-skills{
+
+    padding:100px 0;
+
+}
+
+.skills-category-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+
+}
+
+.skill-category{
+
+    padding:35px;
+
+}
+
+.skill-category h3{
+
+    color:var(--primary);
+
+    margin-bottom:20px;
+
+}
+
+.skill-category ul{
+
+    list-style:none;
+
+}
+
+.skill-category li{
+
+    padding:12px 0;
+
+    border-bottom:1px solid rgba(255,255,255,.08);
+
+}
+
+.skill-category li:last-child{
+
+    border-bottom:none;
+
+}
