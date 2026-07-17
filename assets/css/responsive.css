@@ -346,3 +346,12 @@
     }
 
 }
+@media (max-width:768px){
+
+    .lab-grid{
+
+        grid-template-columns:1fr;
+
+    }
+
+}
