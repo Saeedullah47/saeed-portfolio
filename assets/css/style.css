@@ -2837,3 +2837,98 @@ NETWORK STATUS
     }
 
 }
+/*==========================
+NOC DASHBOARD
+==========================*/
+
+.noc-dashboard{
+
+    display:grid;
+
+    grid-template-columns:repeat(3,1fr);
+
+    gap:20px;
+
+    margin-top:40px;
+
+}
+
+.noc-card{
+
+    background:#0f172a;
+
+    border:1px solid #2563eb;
+
+    border-radius:15px;
+
+    padding:20px;
+
+    transition:.3s;
+
+}
+
+.noc-card:hover{
+
+    transform:translateY(-8px);
+
+    box-shadow:0 0 20px rgba(56,189,248,.35);
+
+}
+
+.noc-card h4{
+
+    color:#38bdf8;
+
+    margin-bottom:12px;
+
+}
+
+.noc-card span{
+
+    color:#cbd5e1;
+
+}
+
+.indicator{
+
+    width:12px;
+
+    height:12px;
+
+    border-radius:50%;
+
+    margin-bottom:12px;
+
+}
+
+.indicator.online{
+
+    background:#22c55e;
+
+    box-shadow:0 0 12px #22c55e;
+
+    animation:statusBlink 1.2s infinite;
+
+}
+
+@keyframes statusBlink{
+
+    0%{
+
+        opacity:1;
+
+    }
+
+    50%{
+
+        opacity:.4;
+
+    }
+
+    100%{
+
+        opacity:1;
+
+    }
+
+}
