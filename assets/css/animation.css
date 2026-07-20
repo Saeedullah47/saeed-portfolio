@@ -1,0 +1,1151 @@
+/* =====================================
+   ENTERPRISE NETWORK ANIMATIONS
+======================================*/
+
+/* Moving Data Packets */
+
+.data-packet,
+.packet,
+.horizontal-packet{
+
+position:absolute;
+width:12px;
+height:12px;
+border-radius:50%;
+background:#00d4ff;
+
+box-shadow:
+0 0 8px #00d4ff,
+0 0 18px #00d4ff,
+0 0 35px #00d4ff;
+
+animation:dataFlow 2.5s linear infinite;
+
+}
+
+@keyframes dataFlow{
+
+0%{
+transform:translateX(-15px);
+opacity:0;
+}
+
+15%{
+opacity:1;
+}
+
+100%{
+transform:translateX(100%);
+opacity:0;
+}
+
+}
+
+
+/* Vertical Flow */
+
+.line.vertical{
+
+position:relative;
+overflow:hidden;
+
+}
+
+.line.vertical .packet{
+
+animation:verticalPacket 2.8s linear infinite;
+
+}
+
+@keyframes verticalPacket{
+
+0%{
+
+transform:translateY(-20px);
+
+opacity:0;
+
+}
+
+20%{
+
+opacity:1;
+
+}
+
+100%{
+
+transform:translateY(250px);
+
+opacity:0;
+
+}
+
+}
+
+
+/* Firewall Pulse */
+
+.firewall{
+
+animation:firewallPulse 2.5s infinite;
+
+}
+
+@keyframes firewallPulse{
+
+0%,100%{
+
+transform:scale(1);
+
+box-shadow:0 0 15px rgba(0,191,255,.25);
+
+}
+
+50%{
+
+transform:scale(1.08);
+
+box-shadow:
+0 0 30px rgba(0,191,255,.5),
+0 0 60px rgba(0,191,255,.25);
+
+}
+
+}
+
+
+/* Internet Globe */
+
+.internet i{
+
+animation:rotateGlobe 10s linear infinite;
+
+}
+
+@keyframes rotateGlobe{
+
+from{
+
+transform:rotate(0deg);
+
+}
+
+to{
+
+transform:rotate(360deg);
+
+}
+
+}
+
+
+/* Router */
+
+.router{
+
+animation:routerFloat 4s ease-in-out infinite;
+
+}
+
+@keyframes routerFloat{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-8px);
+
+}
+
+}
+
+
+/* Router LEDs */
+
+.router .led{
+
+animation:ledBlink .8s infinite alternate;
+
+background:#00ff66;
+
+box-shadow:
+0 0 8px #00ff66,
+0 0 18px #00ff66;
+
+}
+
+@keyframes ledBlink{
+
+from{
+
+opacity:.4;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+
+/* Switch */
+
+.switch{
+
+animation:switchPulse 3s infinite;
+
+}
+
+@keyframes switchPulse{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.04);
+
+}
+
+}
+
+
+/* Branch Cards */
+
+.branch-card{
+
+transition:.4s;
+
+}
+
+.branch-card:hover{
+
+transform:
+translateY(-10px)
+scale(1.05);
+
+box-shadow:
+0 20px 45px rgba(0,191,255,.3);
+
+}
+
+
+/* WiFi */
+
+.wifi-signal span{
+
+display:block;
+
+width:8px;
+
+height:8px;
+
+margin:6px auto;
+
+border-radius:50%;
+
+background:#00d4ff;
+
+animation:wifiBlink 1.2s infinite;
+
+}
+
+.wifi-signal span:nth-child(2){
+
+animation-delay:.25s;
+
+}
+
+.wifi-signal span:nth-child(3){
+
+animation-delay:.5s;
+
+}
+
+@keyframes wifiBlink{
+
+0%,100%{
+
+opacity:.2;
+
+transform:scale(.8);
+
+}
+
+50%{
+
+opacity:1;
+
+transform:scale(1.3);
+
+}
+
+}
+
+
+/* Network Nodes */
+
+.network-node{
+
+transition:.35s;
+
+}
+
+.network-node:hover{
+
+transform:
+translateY(-10px)
+scale(1.06);
+
+box-shadow:
+0 20px 40px rgba(0,191,255,.35);
+
+}
+
+
+/* Floating Glow */
+
+.network-dashboard::after{
+
+content:"";
+
+position:absolute;
+
+width:260px;
+
+height:260px;
+
+right:-90px;
+
+bottom:-90px;
+
+background:#00bfff;
+
+filter:blur(120px);
+
+opacity:.15;
+
+animation:floatingGlow 6s ease-in-out infinite;
+
+}
+
+@keyframes floatingGlow{
+
+0%,100%{
+
+transform:scale(1);
+
+}
+
+50%{
+
+transform:scale(1.3);
+
+}
+
+}
+/* ======================================
+      ENTERPRISE NOC MONITOR
+====================================== */
+
+/* NOC Cards */
+
+.noc-card{
+
+position:relative;
+overflow:hidden;
+transition:.4s;
+border:1px solid rgba(255,255,255,.08);
+background:rgba(255,255,255,.05);
+backdrop-filter:blur(20px);
+
+}
+
+.noc-card:hover{
+
+transform:translateY(-10px);
+
+box-shadow:
+0 25px 45px rgba(0,191,255,.25);
+
+}
+
+/* Running Scan */
+
+.noc-card::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:80%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+90deg,
+transparent,
+rgba(0,212,255,.45),
+transparent
+);
+
+animation:scan 4s linear infinite;
+
+}
+
+@keyframes scan{
+
+100%{
+
+left:140%;
+
+}
+
+}
+
+/* Online Indicator */
+
+.indicator{
+
+width:12px;
+height:12px;
+border-radius:50%;
+background:#00ff5b;
+
+box-shadow:
+
+0 0 8px #00ff5b,
+0 0 18px #00ff5b,
+0 0 35px #00ff5b;
+
+animation:onlineBlink 1s infinite alternate;
+
+}
+
+@keyframes onlineBlink{
+
+from{
+
+opacity:.35;
+
+}
+
+to{
+
+opacity:1;
+
+}
+
+}
+
+/* Status Cards */
+
+.status-card{
+
+transition:.35s;
+
+}
+
+.status-card:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+
+0 15px 35px rgba(0,191,255,.25);
+
+}
+
+/* Metrics */
+
+.metric{
+
+margin:30px 0;
+
+}
+
+.progress{
+
+height:10px;
+
+border-radius:30px;
+
+overflow:hidden;
+
+background:#162636;
+
+}
+
+.progress-fill{
+
+height:100%;
+
+border-radius:30px;
+
+background:
+
+linear-gradient(
+90deg,
+#00bfff,
+#0095ff,
+#005eff
+);
+
+animation:bandwidth 3s ease-in-out infinite;
+
+}
+
+@keyframes bandwidth{
+
+0%{
+
+width:35%;
+
+}
+
+25%{
+
+width:72%;
+
+}
+
+50%{
+
+width:92%;
+
+}
+
+75%{
+
+width:64%;
+
+}
+
+100%{
+
+width:40%;
+
+}
+
+}
+
+/* Live Network Text */
+
+.noc-card span{
+
+position:relative;
+
+}
+
+.noc-card span::after{
+
+content:"";
+
+display:inline-block;
+
+margin-left:8px;
+
+width:8px;
+
+height:8px;
+
+border-radius:50%;
+
+background:#00ff5b;
+
+animation:ping .8s infinite alternate;
+
+}
+
+@keyframes ping{
+
+from{
+
+opacity:.4;
+
+transform:scale(.7);
+
+}
+
+to{
+
+opacity:1;
+
+transform:scale(1.5);
+
+}
+
+}
+
+/* Floating Animation */
+
+.noc-dashboard{
+
+animation:floatingNOC 8s ease-in-out infinite;
+
+}
+
+@keyframes floatingNOC{
+
+0%,100%{
+
+transform:translateY(0);
+
+}
+
+50%{
+
+transform:translateY(-6px);
+
+}
+
+}
+/* =========================================
+      ENTERPRISE CYBER BACKGROUND
+========================================= */
+
+body{
+
+background:#071421;
+
+background-image:
+
+linear-gradient(rgba(255,255,255,.03) 1px,transparent 1px),
+
+linear-gradient(90deg,rgba(255,255,255,.03) 1px,transparent 1px);
+
+background-size:45px 45px;
+
+animation:gridAnimation 20s linear infinite;
+
+}
+
+@keyframes gridAnimation{
+
+0%{
+
+background-position:0 0;
+
+}
+
+100%{
+
+background-position:45px 45px;
+
+}
+
+}
+
+
+/* Floating Blue Glow */
+
+body::before{
+
+content:"";
+
+position:fixed;
+
+width:700px;
+
+height:700px;
+
+left:-250px;
+
+top:-250px;
+
+border-radius:50%;
+
+background:radial-gradient(circle,#0099ff33 0%,transparent 70%);
+
+filter:blur(80px);
+
+animation:glowMove1 18s ease-in-out infinite;
+
+pointer-events:none;
+
+z-index:-2;
+
+}
+
+body::after{
+
+content:"";
+
+position:fixed;
+
+width:650px;
+
+height:650px;
+
+right:-200px;
+
+bottom:-200px;
+
+border-radius:50%;
+
+background:radial-gradient(circle,#00d4ff22 0%,transparent 70%);
+
+filter:blur(80px);
+
+animation:glowMove2 20s ease-in-out infinite;
+
+pointer-events:none;
+
+z-index:-2;
+
+}
+
+@keyframes glowMove1{
+
+0%,100%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(120px,80px);
+
+}
+
+}
+
+@keyframes glowMove2{
+
+0%,100%{
+
+transform:translate(0,0);
+
+}
+
+50%{
+
+transform:translate(-120px,-70px);
+
+}
+
+}
+
+
+/* Glass Effect */
+
+.card{
+
+background:rgba(255,255,255,.06);
+
+backdrop-filter:blur(20px);
+
+border:1px solid rgba(255,255,255,.08);
+
+transition:.4s;
+
+}
+
+.card:hover{
+
+transform:translateY(-10px);
+
+border-color:#00bfff;
+
+box-shadow:
+
+0 25px 60px rgba(0,191,255,.25);
+
+}
+
+
+/* Section Animation */
+
+section{
+
+opacity:0;
+
+transform:translateY(60px);
+
+animation:fadeSection .9s forwards;
+
+animation-timeline:view();
+
+animation-range:entry 20% cover 35%;
+
+}
+
+@keyframes fadeSection{
+
+to{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+}
+
+
+/* Titles */
+
+.section-title h2{
+
+position:relative;
+
+display:inline-block;
+
+}
+
+.section-title h2::after{
+
+content:"";
+
+position:absolute;
+
+left:50%;
+
+bottom:-12px;
+
+transform:translateX(-50%);
+
+width:0;
+
+height:4px;
+
+border-radius:20px;
+
+background:
+
+linear-gradient(90deg,#00d4ff,#0066ff);
+
+animation:titleLine 2s forwards;
+
+}
+
+@keyframes titleLine{
+
+to{
+
+width:90px;
+
+}
+
+}
+
+
+/* Mouse Glow */
+
+.card::after{
+
+content:"";
+
+position:absolute;
+
+inset:0;
+
+background:
+
+radial-gradient(circle at center,
+
+rgba(0,191,255,.18),
+
+transparent 65%);
+
+opacity:0;
+
+transition:.4s;
+
+pointer-events:none;
+
+}
+
+.card:hover::after{
+
+opacity:1;
+
+}
+
+
+/* Scrollbar */
+
+::-webkit-scrollbar{
+
+width:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+background:#081523;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#00bfff,
+
+#005eff
+
+);
+
+border-radius:20px;
+
+}
+
+::-webkit-scrollbar-thumb:hover{
+
+background:#00d4ff;
+
+}
+/* ==========================================
+      ULTIMATE RECRUITER EXPERIENCE
+========================================== */
+
+/* Premium Card Hover */
+
+.card{
+
+transform-style:preserve-3d;
+will-change:transform;
+
+}
+
+.card:hover{
+
+transform:
+perspective(1000px)
+rotateX(4deg)
+rotateY(-4deg)
+translateY(-12px);
+
+}
+
+/* Blue Border Animation */
+
+.card::before{
+
+content:"";
+
+position:absolute;
+
+inset:-1px;
+
+border-radius:inherit;
+
+padding:1px;
+
+background:
+
+linear-gradient(
+90deg,
+transparent,
+#00d4ff,
+transparent
+);
+
+-webkit-mask:
+linear-gradient(#fff 0 0) content-box,
+linear-gradient(#fff 0 0);
+
+-webkit-mask-composite:xor;
+
+opacity:0;
+
+transition:.4s;
+
+}
+
+.card:hover::before{
+
+opacity:1;
+
+animation:borderRun 2s linear infinite;
+
+}
+
+@keyframes borderRun{
+
+100%{
+
+filter:hue-rotate(360deg);
+
+}
+
+}
+
+/* Floating Icons */
+
+.tool-card img,
+.tech-stack i,
+.technology-card i,
+.lab-card i{
+
+transition:.5s;
+
+}
+
+.tool-card:hover img,
+.tech-stack:hover i,
+.technology-card:hover i,
+.lab-card:hover i{
+
+transform:
+translateY(-10px)
+scale(1.15);
+
+filter:drop-shadow(0 0 15px #00d4ff);
+
+}
+
+/* Hero Glow */
+
+.hero h1{
+
+text-shadow:
+
+0 0 20px rgba(0,191,255,.3);
+
+}
+
+/* Button Shine */
+
+.btn{
+
+position:relative;
+
+overflow:hidden;
+
+}
+
+.btn::before{
+
+content:"";
+
+position:absolute;
+
+left:-120%;
+
+top:0;
+
+width:50%;
+
+height:100%;
+
+background:
+
+linear-gradient(
+
+90deg,
+
+transparent,
+
+rgba(255,255,255,.45),
+
+transparent
+
+);
+
+transform:skewX(-20deg);
+
+}
+
+.btn:hover::before{
+
+animation:shine .8s;
+
+}
+
+@keyframes shine{
+
+100%{
+
+left:180%;
+
+}
+
+}
+
+/* Network Lines Glow */
+
+.network-line,
+.line{
+
+filter:drop-shadow(0 0 8px #00d4ff);
+
+}
+
+/* Footer */
+
+.footer{
+
+background:
+
+linear-gradient(
+
+180deg,
+
+#071421,
+
+#030b12
+
+);
+
+border-top:1px solid rgba(0,191,255,.2);
+
+}
+
+/* Social Icons */
+
+.social-icons a{
+
+transition:.35s;
+
+}
+
+.social-icons a:hover{
+
+transform:
+
+translateY(-6px)
+
+scale(1.15);
+
+color:#00d4ff;
+
+}
+
+/* Cursor */
+
+body{
+
+cursor:default;
+
+}
+
+a,
+button{
+
+cursor:pointer;
+
+}

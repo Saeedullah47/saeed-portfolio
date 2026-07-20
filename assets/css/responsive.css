@@ -643,3 +643,252 @@ grid-template-columns:1fr;
 }
 
 }
+/* =====================================
+   NOC Dashboard Responsive
+===================================== */
+
+@media (max-width:992px){
+
+.noc-center{
+
+padding:90px 0;
+
+}
+
+.noc-grid{
+
+grid-template-columns:repeat(2,1fr);
+
+gap:20px;
+
+}
+
+.noc-box{
+
+padding:30px 20px;
+
+}
+
+.noc-box h1{
+
+font-size:32px;
+
+}
+
+}
+
+@media (max-width:768px){
+
+.noc-grid{
+
+grid-template-columns:1fr;
+
+}
+
+.noc-box{
+
+padding:25px 20px;
+
+}
+
+.noc-box h3{
+
+font-size:18px;
+
+}
+
+.noc-box h1{
+
+font-size:28px;
+
+}
+
+.noc-box small{
+
+font-size:14px;
+
+}
+
+}
+
+@media (max-width:480px){
+
+.noc-center{
+
+padding:70px 0;
+
+}
+
+.noc-grid{
+
+gap:15px;
+
+}
+
+.noc-box{
+
+padding:20px 15px;
+
+border-radius:15px;
+
+}
+
+.noc-box h3{
+
+font-size:16px;
+
+}
+
+.noc-box h1{
+
+font-size:24px;
+
+}
+
+.noc-box small{
+
+font-size:13px;
+
+}
+
+}
+/*==========================
+WORLD MAP RESPONSIVE
+==========================*/
+
+@media(max-width:992px){
+
+.world-map{
+
+height:550px;
+
+}
+
+.location i{
+
+font-size:24px;
+
+}
+
+.location span{
+
+font-size:14px;
+
+}
+
+}
+
+@media(max-width:768px){
+
+.world-map{
+
+height:auto;
+
+display:flex;
+
+flex-direction:column;
+
+align-items:center;
+
+padding:40px 20px;
+
+gap:25px;
+
+}
+
+.location{
+
+position:static;
+
+}
+
+.line{
+
+display:none;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.world-network{
+
+padding:70px 0;
+
+}
+
+.location i{
+
+font-size:20px;
+
+}
+
+.location span{
+
+font-size:13px;
+
+}
+
+}
+/*==========================
+SERVER RACK RESPONSIVE
+==========================*/
+
+@media(max-width:768px){
+
+.server-rack{
+
+padding:80px 0;
+
+}
+
+.rack{
+
+padding:18px;
+
+}
+
+.rack-unit{
+
+padding:18px;
+
+}
+
+.rack-unit h4{
+
+font-size:18px;
+
+}
+
+.rack-unit small{
+
+font-size:13px;
+
+}
+
+}
+
+@media(max-width:480px){
+
+.rack{
+
+padding:12px;
+
+}
+
+.rack-unit{
+
+padding:16px;
+
+}
+
+.led{
+
+right:15px;
+
+top:20px;
+
+}
+
+}
